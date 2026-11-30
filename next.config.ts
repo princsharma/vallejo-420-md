@@ -82,7 +82,7 @@ const nextConfig: NextConfig = {
       {
         source: "/author",
         destination: "/editorial-team/",
-        permanent: true,
+        statusCode:301,
       },
     ];
   },
