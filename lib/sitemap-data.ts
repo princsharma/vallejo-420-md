@@ -1,6 +1,6 @@
 import { absoluteUrl, sitemapPaths } from "@/lib/site-pages";
 
-export type SitemapGroup = "home" | "core" | "doctors" | "policy" | "editorial-team";
+export type SitemapGroup = "home" | "core" | "doctors" | "policy" | "editorial-team" | "faq";
 
 export type SitemapEntry = {
   loc: string;
@@ -21,6 +21,7 @@ export const SITEMAP_SECTIONS: {
   { group: "doctors", phase: "PHASE 2", title: "DOCTOR PAGES" },
   { group: "policy", phase: "PHASE 3", title: "LEGAL & POLICY" },
   { group:"editorial-team", phase:"PHASE 4",title :"EDITORIAL TEAM"},
+  { group:"faq", phase:"PHASE 5",title:"FAQ"},
 ];
 
 function groupForPath(path: string): SitemapGroup {
@@ -28,6 +29,7 @@ function groupForPath(path: string): SitemapGroup {
   if (path.includes("/policy/")) return "policy";
   if (path.includes("/our-doctors/")) return "doctors";
   if(path.includes("/editorial-team/")) return "editorial-team";
+ if(path.includes("/faq/")) return "faq";
   return "core";
 }
 

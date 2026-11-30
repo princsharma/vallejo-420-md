@@ -168,6 +168,12 @@ export const sitePages: SitePage[] = [
       "Essential ($55), Enhanced ($99), and Premium ($199) plans covering digital recommendations, mailed hard copies, MMJ ID cards, and cultivation-related protections.",
     inSitemap: false,
   },
+  {
+    label:"FAQ",
+    path:"/faq/",
+    description:"Frequently asked Questions about Medical Marijuana Card in Vallejo, CA.",
+    inSitemap:true,
+  }
 ];
 
 /** Build an absolute URL without mangling hash fragments when trailing slashes are used. */
