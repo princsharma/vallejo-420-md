@@ -55,6 +55,13 @@ export function proxy(request: NextRequest) {
     return NextResponse.redirect(url, 301);
   }
 
+  if (pathname === "/author" || pathname === "/author/") {
+    return NextResponse.redirect(
+      new URL("/editorial-team/", request.url),
+      308,
+    );
+  }
+
   const normalizedPathname = withTrailingSlash(pathname);
 
   if (normalizedPathname === GONE_PAGE_PATH) {

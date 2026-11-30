@@ -252,7 +252,7 @@ export default function AboutUsPage() {
                 <div className="ds-lead mx-auto mt-4 max-w-xl space-y-4 text-pretty text-black/90 md:mx-0 md:max-w-none">
                   <p>
                     Many people in Vallejo may benefit from medical cannabis but
-                    never take the first step. Some aren't sure which
+                    never take the first step. Some aren&apos;t sure which
                     conditions may qualify. Others have concerns about stigma or
                     find it difficult to fit an in-person clinic visit into their
                     schedules. We started Vallejo 420 MD to help address these

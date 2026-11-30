@@ -80,15 +80,10 @@ const nextConfig: NextConfig = {
         statusCode: 301,
       },
       {
-        source: "/get-your-card",
-        destination: "/",
-        statusCode: 301,
+        source: "/author",
+        destination: "/editorial-team/",
+        permanent: true,
       },
-      {
-        source:"/author",
-        destination:"/editorial-team",
-        statusCode: 301,
-      }
     ];
   },
   async rewrites() {
