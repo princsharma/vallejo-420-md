@@ -1,27 +1,20 @@
-import { absoluteUrl, sitemapPaths } from "@/lib/site-pages";
+import { NextResponse } from "next/server";
 
-export async function GET() {
-  const lastmod = new Date().toISOString();
-  const routes = sitemapPaths();
+import {
+  buildSitemapEntries,
+  entriesToXml,
+  prefersHtmlSitemapView,
+} from "@/lib/sitemap-data";
 
-  const urlEntries = routes
-    .map(
-      (route) => `  <url>
-    <loc>${absoluteUrl(route)}</loc>
-    <lastmod>${lastmod}</lastmod>
-    <changefreq>${route === "/" ? "daily" : "weekly"}</changefreq>
-    <priority>${route === "/" ? "1" : "0.5"}</priority>
-  </url>`
-    )
-    .join("\n");
+export async function GET(request: Request) {
+  if (prefersHtmlSitemapView(request)) {
+    return NextResponse.redirect(new URL("/sitemap/", request.url), 302);
+  }
 
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="/media/sitemap.xsl"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urlEntries}
-</urlset>`;
+  const entries = buildSitemapEntries();
+  const xml = entriesToXml(entries);
 
   return new Response(xml, {
-    headers: new Headers({ "content-type": "application/xml" }),
+    headers: new Headers({ "content-type": "application/xml; charset=utf-8" }),
   });
 }
