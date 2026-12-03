@@ -67,12 +67,12 @@ const nextConfig: NextConfig = {
       ...policySlugs.map((slug) => ({
         source: `/${slug}`,
         destination: `/policy/${slug}/`,
-        permanent: true,
+        statusCode:301,
       })),
       {
         source: "/about",
         destination: "/about-us/",
-        permanent: true,
+        statusCode:301,
       },
       {
         source: "/get-your-card",
