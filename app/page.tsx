@@ -164,6 +164,10 @@ const homeJsonLd = {
         { "@id": `${siteUrl}our-doctors/rick-rieser/#physician` },
         { "@id": `${siteUrl}our-doctors/johnathan-miller/#physician` },
       ],
+      employee: [
+        { "@id": `${siteUrl}editorial-team/daalon-b-echols/#person` },
+        { "@id": `${siteUrl}editorial-team/octavia-wyche/#person` },
+      ],
     },
     {
       "@type": "Offer",
@@ -220,6 +224,105 @@ const homeJsonLd = {
       jobTitle: "Physician",
       url: `${siteUrl}our-doctors/johnathan-miller/`,
       memberOf: { "@id": businessId },
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": `${siteUrl}editorial-team/daalon-b-echols/#profilepage`,
+      url: `${siteUrl}editorial-team/daalon-b-echols/`,
+      name: "Daalon B. Echols, MD | Medical Author at Vallejo 420 MD",
+      description:
+        "Meet Dr. Daalon B. Echols, a board-certified neurologist with 21+ years of clinical experience in neurology, neurophysiology, and internal medicine. A Princeton graduate with an MD from Washington University in St. Louis, he writes and reviews medical cannabis content at Vallejo 420 MD, covering how qualifying conditions are evaluated and what patients should know before seeking a recommendation.",
+      inLanguage: "en-US",
+      isPartOf: { "@id": `${siteUrl}#website` },
+      mainEntity: {
+        "@id": `${siteUrl}editorial-team/daalon-b-echols/#person`,
+      },
+    },
+    {
+      "@type": "Person",
+      "@id": `${siteUrl}editorial-team/daalon-b-echols/#person`,
+      name: "Daalon B. Echols",
+      honorificPrefix: "Dr.",
+      honorificSuffix: "MD",
+      url: `${siteUrl}editorial-team/daalon-b-echols/`,
+      image: `${siteUrl}media/daalonb-echols.webp`,
+      jobTitle: "Board-Certified Neurologist & Medical Author",
+      description:
+        "Dr. Echols is a board-certified neurologist with more than two decades of experience in neurology, neurophysiology, and internal medicine. At Vallejo 420 MD he writes and reviews patient education content on medical cannabis.",
+      email: "daalon-echols@mymmjdoctor.com",
+      worksFor: { "@id": businessId },
+      alumniOf: [
+        { "@type": "CollegeOrUniversity", name: "Princeton University" },
+        {
+          "@type": "CollegeOrUniversity",
+          name: "Washington University in St. Louis",
+        },
+      ],
+      hasCredential: {
+        "@type": "EducationalOccupationalCredential",
+        credentialCategory: "Board Certification",
+        name: "Board-Certified Neurologist",
+      },
+      knowsAbout: [
+        "Neurology",
+        "Neurophysiology",
+        "Internal medicine",
+        "Medical cannabis education",
+        "Qualifying condition evaluation",
+        "Patient-friendly medical writing",
+      ],
+      sameAs: [
+        "https://www.linkedin.com/in/daalon-echols",
+        "https://npiregistry.cms.hhs.gov/provider-view/1619089166",
+        "https://npidb.org/doctors/allopathic_osteopathic_physicians/neurology_2084n0400x/1619089166.aspx",
+        "https://doctor.webmd.com/doctor/daalon-echols-a5bee825-0168-4f3d-953d-9326130136ce-overview",
+      ],
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": `${siteUrl}editorial-team/octavia-wyche/#profilepage`,
+      url: `${siteUrl}editorial-team/octavia-wyche/`,
+      name: "Octavia Wyche | Healthcare Content Writer at Vallejo 420 MD",
+      description:
+        "Meet Octavia Wyche, a certified paralegal and technical writer with 10 years of experience in health and telehealth content. She holds a B.S. in Biology from Howard University and a Paralegal Administrative Officer Certification, and writes compliance-focused content at Vallejo 420 MD on healthcare regulations and medical cannabis programs in California.",
+      inLanguage: "en-US",
+      isPartOf: { "@id": `${siteUrl}#website` },
+      mainEntity: {
+        "@id": `${siteUrl}editorial-team/octavia-wyche/#person`,
+      },
+    },
+    {
+      "@type": "Person",
+      "@id": `${siteUrl}editorial-team/octavia-wyche/#person`,
+      name: "Octavia Wyche",
+      url: `${siteUrl}editorial-team/octavia-wyche/`,
+      image: `${siteUrl}media/octavia-wyche.webp`,
+      jobTitle: "Healthcare & Regulatory Content Writer",
+      description:
+        "Octavia Wyche is a certified paralegal and technical writer with 10 years of experience in health and telehealth content, specializing in healthcare regulations, medical cannabis education, and compliance-focused content.",
+      email: "octavia-wyche@mymmjdoctor.com",
+      worksFor: { "@id": businessId },
+      alumniOf: {
+        "@type": "CollegeOrUniversity",
+        name: "Howard University",
+      },
+      hasCredential: {
+        "@type": "EducationalOccupationalCredential",
+        credentialCategory: "Certification",
+        name: "Paralegal Administrative Officer Certification",
+      },
+      knowsAbout: [
+        "Healthcare regulations and compliance",
+        "Medical cannabis program education",
+        "Technical and healthcare documentation",
+        "Legal and regulatory content",
+        "Plain-language health writing",
+      ],
+      sameAs: [
+        "https://www.linkedin.com/in/octavia-wyche",
+        "https://octaviathewriter.wordpress.com/",
+        "https://www.instagram.com/octavia_the_writer",
+      ],
     },
   ],
 };
