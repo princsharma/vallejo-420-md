@@ -26,7 +26,10 @@ export function HomeEvaluation() {
           </div>
         </div>
 
-        <div className="rounded-2xl border border-white/10 bg-white p-5 shadow-[0_8px_24px_rgb(11_93_42_/_12%)] md:p-8">
+        <div
+          id="get-applied"
+          className="scroll-mt-28 rounded-2xl border border-white/10 bg-white p-5 shadow-[0_8px_24px_rgb(11_93_42_/_12%)] md:p-8"
+        >
           <h3 className="ds-h4">Book Your Evaluation</h3>
           <p className="ds-small mt-2 text-black/90">Takes about 2 minutes.</p>
           <div className="mt-6">

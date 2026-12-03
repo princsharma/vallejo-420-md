@@ -111,13 +111,13 @@ const CONTENT_STEPS = [
     {
         title: "Editorial Polish",
         description:
-            "Editors review each draft for structure, clarity, and completeness so it is easy to follow and genuinely useful.",
+            "Our editors review each draft for structure, clarity, and completeness so it is easy to follow and genuinely useful.",
         Icon: BookOpenCheck,
     },
     {
         title: "Clinical Review",
         description:
-            "Articles with medical content go to qualified reviewers whose background matches the topic, who confirm the information is appropriate and responsibly presented.",
+            "Medical articles are reviewed by qualified experts to ensure accuracy and responsible presentation.",
         Icon: Stethoscope,
     },
     {
@@ -153,7 +153,7 @@ const MEDICAL_REVIEWERS = [
         name: "Rick Rieser",
         role: "Medical Reviewer",
         photoSrc: "/media/rick-rieser.webp",
-        bio: "Rick Rieser contributes to the review of healthcare educational content, supporting clear communication and responsible presentation of medical information. His role in the editorial process helps ensure that reviewed materials are appropriate for their intended audience and communicate important health information accurately.",
+        bio: "Rick Rieser contributes to the review of healthcare educational content, supporting clear communication and responsible presentation of medical information. He helps ensure reviewed content is accurate, clear, and relevant to its intended audience."
     },
     {
         slug: "johnathan-miller",
@@ -243,7 +243,8 @@ export default function EditorialTeamPage() {
                         <p className="ds-lead mx-auto mt-5 max-w-4xl text-pretty text-center leading-relaxed text-white/80">
                             Explore medically informed articles, patient education resources,
                             and California-specific medical cannabis guides designed to help
-                            you make informed decisions about your health. The Vallejo 420 MD
+                            you make informed decisions about your health. {" "}
+                            The Vallejo 420 MD
                             editorial team focuses on clear, accurate, and accessible
                             information about medical cannabis, patient eligibility,
                             documentation requirements, and California regulations.
@@ -457,6 +458,22 @@ export default function EditorialTeamPage() {
                                 Speak With Our Team 
                             </a>
                         </div>
+                        <p className="ds-body mx-auto mt-10 max-w-3xl text-pretty text-center text-sm leading-relaxed text-white/85 md:text-base">
+                            <strong className="font-semibold text-white">
+                                Medical Disclaimer:
+                            </strong>{" "}
+                            The information on this website is provided for educational
+                            purposes only and is not a substitute for professional medical
+                            advice, diagnosis, or treatment. Vallejo 420 MD connects patients
+                            with state-licensed physicians for medical cannabis evaluations
+                            in accordance with applicable California laws. Approval is
+                            determined solely by the evaluating physician. Individual
+                            eligibility and treatment decisions should be discussed with a
+                            qualified healthcare professional. Laws and regulations may change,
+                            so consult current official California resources for the latest
+                            requirements. Vallejo 420 MD does not provide or sell cannabis
+                            products.
+                        </p>
                     </div>
                 </section>
 

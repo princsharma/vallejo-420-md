@@ -120,8 +120,7 @@ export const homePricing = {
       featured: true,
       features: [
         "Everything in Basic",
-        "Plastic MMIC ID card",
-        "MMIC delivered via email",
+        "Plastic ID card",
         "Printed recommendation copy",
       ],
     },

@@ -46,10 +46,10 @@ export function HomeFaq() {
               value={`faq-${index}`}
               className="rounded-2xl border border-border bg-warm-white px-4 shadow-sm"
             >
-              <AccordionTrigger className="items-center gap-4 rounded-xl px-2 py-5 text-left ds-faq font-bold text-dark-green hover:no-underline md:py-6 [&_[data-slot=accordion-trigger-icon]]:size-5 [&_[data-slot=accordion-trigger-icon]]:shrink-0 [&_[data-slot=accordion-trigger-icon]]:text-dark-green">
+              <AccordionTrigger className="items-left gap-4 rounded-xl px-2 py-5 text-left ds-faq font-bold text-dark-green hover:no-underline md:py-6 [&_[data-slot=accordion-trigger-icon]]:size-5 [&_[data-slot=accordion-trigger-icon]]:shrink-0 [&_[data-slot=accordion-trigger-icon]]:text-dark-green">
                 {faq.question}
               </AccordionTrigger>
-              <AccordionContent className="ds-body px-2 pb-5 pt-0 text-left text-black/90 md:pb-6">
+              <AccordionContent className="ds-body px-2 pb-5 pt-0 text-left text-base text-black/90 md:pb-6">
                 {faq.question.includes("Private") || faq.question.includes("Information Private") ? (
                   <p>
                     Yes. Visits use HIPAA-compliant telehealth, and your health information is kept confidential and
