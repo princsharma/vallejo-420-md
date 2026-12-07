@@ -8,6 +8,7 @@ import { Breadcrumbs } from "@/components/breadcrumbs";
 import { DoctorRickRieserProfileView } from "@/components/doctor-rick-rieser-profile";
 import { DoctorJohnathanMillerProfileView } from "@/components/doctor-johnathan-miller-profile";
 import { DoctorPhotoPlaceholder } from "@/components/doctor-photo-placeholder";
+import { SeoPageIntro } from "@/components/seo-page-intro";
 import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
 import {
@@ -205,6 +206,7 @@ export default async function DoctorProfilePage({ params }: PageProps) {
         </section>
           </>
         )}
+        <SeoPageIntro page="physician-profile" />
       </main>
       <SiteFooter />
     </>

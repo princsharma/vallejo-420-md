@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { SeoPageIntro } from "@/components/seo-page-intro";
 import { SiteFooter } from "@/components/site-footer";
 import { createPolicyMetadata } from "@/lib/policy-metadata";
 
@@ -161,6 +162,7 @@ export default function PolicyHubPage() {
             </div>
           </div>
         </section>
+        <SeoPageIntro page="policy" />
       </main>
       <SiteFooter />
     </>

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { MedicalAuthorProfileView } from "@/components/medical-author-profile-view";
+import { SeoPageIntro } from "@/components/seo-page-intro";
 import { SiteFooter } from "@/components/site-footer";
 import { octaviaWycheProfile } from "@/lib/medical-author-profiles/octavia-wyche";
 import {
@@ -68,6 +69,7 @@ export default function OctaviaWycheAuthorPage() {
             />
           }
         />
+        <SeoPageIntro page="editorial-author" />
       </main>
       <SiteFooter />
     </div>

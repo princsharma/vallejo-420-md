@@ -1,5 +1,6 @@
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { FaqPageContent } from "@/components/faq-page-content";
+import { SeoPageIntro } from "@/components/seo-page-intro";
 import { SiteFooter } from "@/components/site-footer";
 import { getMetadataBaseUrl } from "@/lib/metadata-base";
 import { siteConfig } from "@/lib/site-data";
@@ -76,6 +77,7 @@ export default function FaqPage() {
       <section id="faq" className="ds-section bg-white">
         <FaqPageContent />
       </section>
+      <SeoPageIntro page="faq" />
       <SiteFooter />
     </main>
   );

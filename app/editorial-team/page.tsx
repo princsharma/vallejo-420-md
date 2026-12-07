@@ -14,6 +14,7 @@ import {
 import { BookingButton } from "@/components/booking-dialog";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { DoctorPhotoPlaceholder } from "@/components/doctor-photo-placeholder";
+import { SeoPageIntro } from "@/components/seo-page-intro";
 import { SiteFooter } from "@/components/site-footer";
 import { doctorProfilePath } from "@/lib/doctors";
 import {
@@ -476,7 +477,7 @@ export default function EditorialTeamPage() {
                     </div>
                 </section>
 
-
+                <SeoPageIntro page="editorial-team" />
             </main>
             <SiteFooter />
         </div>

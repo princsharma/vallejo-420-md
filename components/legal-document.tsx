@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { SeoPageIntro } from "@/components/seo-page-intro";
 import { SiteFooter } from "@/components/site-footer";
 
 export function LegalDocument({
@@ -36,6 +37,7 @@ export function LegalDocument({
             {children}
           </div>
         </article>
+        <SeoPageIntro page="policy" />
       </main>
       <SiteFooter />
     </>

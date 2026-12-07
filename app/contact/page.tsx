@@ -3,6 +3,7 @@ import Image from "next/image";
 import { ArrowRight, ArrowUpRight, Clock3, Mail, MapPin, Phone } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { SeoPageIntro } from "@/components/seo-page-intro";
 import { SiteFooter } from "@/components/site-footer";
 import { getMetadataBaseUrl } from "@/lib/metadata-base";
 import { contactInfo, siteConfig } from "@/lib/site-data";
@@ -244,6 +245,7 @@ export default function ContactPage() {
             </div>
           </div>
         </section>
+        <SeoPageIntro page="contact" />
       </main>
       <SiteFooter />
     </>

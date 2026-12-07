@@ -21,6 +21,7 @@ import {
 import { BookingButton } from "@/components/booking-dialog";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { DoctorPhotoPlaceholder } from "@/components/doctor-photo-placeholder";
+import { SeoPageIntro } from "@/components/seo-page-intro";
 import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
 import { doctorProfilePath, doctors } from "@/lib/doctors";
@@ -613,6 +614,7 @@ export default function AboutUsPage() {
             </div>
           </div>
         </section>
+        <SeoPageIntro page="about-us" />
       </main>
       <SiteFooter />
     </>

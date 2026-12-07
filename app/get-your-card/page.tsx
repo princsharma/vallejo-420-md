@@ -24,6 +24,7 @@ import {
 } from "@/components/ui/card";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { Separator } from "@/components/ui/separator";
+import { SeoPageIntro } from "@/components/seo-page-intro";
 import { SiteFooter } from "@/components/site-footer";
 
 export const metadata: Metadata = {
@@ -334,6 +335,7 @@ export default function GetYourCardPage() {
             </div>
           </div>
         </section>
+        <SeoPageIntro page="get-your-card" />
       </main>
       <SiteFooter />
     </>
