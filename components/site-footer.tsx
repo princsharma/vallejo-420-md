@@ -105,8 +105,8 @@ export function SiteFooter() {
               className="inline-flex shrink-0"
             >
               <Image
-                src="/media/vallejo-3.webp"
-                alt="Vallejo 420 MD"
+                src="/media/vallejo-420-md-flogo.webp"
+                alt="vallejo 420 md logo"
                 width={288}
                 height={128}
                 unoptimized
@@ -115,7 +115,7 @@ export function SiteFooter() {
             </Link>
 
             <p className="ds-body mt-4 max-w-sm text-white/75">
-              Vallejo’s trusted choice for online medical marijuana evaluations.
+              Vallejo's trusted choice for online medical marijuana evaluations.
             </p>
           </div>
 
@@ -158,10 +158,7 @@ export function SiteFooter() {
                       href={link.href}
                       className="flex items-center gap-3 hover:text-white"
                     >
-
                       <Icon className="size-5 color-amber" strokeWidth={2} />
-
-
                       {link.label}
                     </Link>
                   </li>

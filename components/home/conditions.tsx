@@ -39,7 +39,7 @@ export function HomeConditions() {
       <div className="ds-container">
         <div className="mx-auto w-full max-w-3xl text-center">
           <h2 className="ds-h2 text-balance">
-            <span className="block text-dark-green">Qualifying Conditions for a </span>
+            <span className="block text-dark-green">Qualifying Conditions for a</span>{" "}
             <span className="block text-amber">Medical Marijuana Card in Vallejo</span>
           </h2>
           <p className="ds-lead ds-mt-after-heading text-pretty text-black/90">{homeConditions.intro}</p>

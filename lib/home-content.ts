@@ -47,6 +47,54 @@ export const homeEvaluation = {
     "Your personal information is handled according to applicable privacy laws and the provider's privacy policies.",
 };
 
+export type HomeEvaluationPhysician = {
+  slug: string;
+  name: string;
+  role: string;
+  photoSrc: string;
+  bio: string;
+  credentials: { label: string; value: string }[];
+};
+
+export const homeEvaluationPhysicians = {
+  title: "Meet Our Physicians",
+  intro: "All evaluations are performed by a California-licensed physician.",
+  items: [
+    {
+      slug: "rick-rieser",
+      name: "Dr. Rick Rieser, MD",
+      role: "Nuclear Medicine Physician",
+      photoSrc: "/media/rick-rieser.webp",
+      bio: "Dr. Rick Rieser, MD, is a California physician specializing in nuclear medicine who provides medical cannabis evaluations. He brings extensive clinical experience and a thoughtful approach to reviewing each patient’s medical history and eligibility for a recommendation.",
+      credentials: [
+        { label: "NPI Number", value: "1740735737" },
+        {
+          label: "Board certification",
+          value: "American Board of Nuclear Medicine",
+        },
+        { label: "Years in practice", value: "10 years" },
+        
+      ],
+    },
+    {
+      slug: "johnathan-miller",
+      name: "Dr. Johnathan Miller, MD",
+      role: "General Medicine Physician",
+      photoSrc: "/media/johnathan-miller.webp",
+      bio: "Dr. Johnathan Miller, MD, is a California-licensed physician whose background includes general medicine and postgraduate training in orthopaedic surgery. He takes a patient-centered approach to medical cannabis evaluations through secure video visits.",
+      credentials: [
+        { label: "NPI Number", value: "1235623372" },
+        {
+          label: "Education",
+          value:
+            "Columbia University Vagelos College of Physicians and Surgeons (MD, 2018)",
+        },
+        { label: "Years in practice", value: "8 years" },
+      ],
+    },
+  ] satisfies HomeEvaluationPhysician[],
+};
+
 export const homeBenefits = {
   title: "Benefits of a Vallejo Medical Marijuana Card",
   intro:

@@ -261,7 +261,7 @@ export default function EditorialTeamPage() {
                     <div className="ds-container">
                         <div className="mx-auto max-w-4xl ">
                             <h2 className="ds-h2 mt-4 text-balance mx-auto text-center ">
-                                <span className="text-dark-green">Meet Our Medical </span>
+                                <span className="text-dark-green">Meet Our Medical</span>{" "}
                                 <span className="text-amber">Editorial Team</span>
                             </h2>
                             <p className="ds-lead ds-mt-after-heading text-center mx-auto text-pretty text-black/90">
@@ -305,7 +305,7 @@ export default function EditorialTeamPage() {
                     <div className="ds-container">
                         <div className="mx-auto max-w-3xl text-center">
                             <h2 className="ds-h2 mt-2 text-balance">
-                                <span className="text-dark-green">Our Commitment to </span>
+                                <span className="text-dark-green">Our Commitment to</span>{""}
                                 <span className="text-amber">Quality Content</span>
                             </h2>
                         </div>
@@ -334,7 +334,7 @@ export default function EditorialTeamPage() {
                         {/* Section Heading */}
                         <div className="mx-auto max-w-3xl text-center">
                             <h2 className="ds-h2 mt-2 text-balance">
-                                <span className="text-dark-green">Our Editorial </span>
+                                <span className="text-dark-green">Our Editorial</span>{" "}
                                 <span className="text-amber">Workflow</span>
                             </h2>
 
@@ -396,47 +396,46 @@ export default function EditorialTeamPage() {
 
                 <section className="ds-section bg-white">
                     <div className="ds-container">
-                            <p className="ds-eyebrow text-amber mx-auto text-center">
-                                Clear, reviewed resources
-                            </p>
-                            <h2 className="ds-h2 mt-2 text-balance text-dark-green mx-auto text-center">
-                                Guidance You Can Act On
-                            </h2>
-                            <p className="ds-lead mx-auto mt-4 text-pretty text-black/90 mx-auto text-center">
-                                Medical cannabis rules in California can be hard to follow,
-                                especially when your health needs and state requirements
-                                overlap. Vallejo 420 MD publishes clear, reviewed guides so you
-                                can understand your options before you decide anything.
-                            </p>
-                            <p className="ds-lead mt-2 text-pretty text-black/90 mx-auto text-center">
-                                Browse our guides on who qualifies, what a patient evaluation
-                                involves, which documents you need, and how California&apos;s
-                                current rules affect you.
-                            </p>
-                            <div className="mt-8 flex flex-wrap justify-center gap-4">
-                                <Link
-                                    href="/our-doctors/"
-                                    className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-amber px-6 text-base font-semibold text-white transition-colors hover:bg-[#d4922f]"
-                                >
-                                    Meet Our Doctors
-                                    <ArrowRight className="size-4" aria-hidden />
-                                </Link>
-                                <Link
-                                    href="/policy/editorial-policy/"
-                                    className="inline-flex h-12 items-center justify-center rounded-lg border border-dark-green bg-dark-green/10 px-6 text-base font-semibold text-dark-green transition-colors hover:bg-white/10"
-                                >
-                                    Editorial Policy
-                                </Link>
-                            </div>
-                    
+                        <p className="ds-eyebrow text-amber mx-auto text-center">
+                            Clear, reviewed resources
+                        </p>
+                        <h2 className="ds-h2 mt-2 text-balance text-dark-green mx-auto text-center">
+                            Guidance You Can Act On
+                        </h2>
+                        <p className="ds-lead mx-auto mt-4 text-pretty text-black/90 mx-auto text-center">
+                            Medical cannabis rules in California can be hard to follow,
+                            especially when your health needs and state requirements
+                            overlap. Vallejo 420 MD publishes clear, reviewed guides so you
+                            can understand your options before you decide anything.
+                        </p>
+                        <p className="ds-lead mt-2 text-pretty text-black/90 mx-auto text-center">
+                            Browse our guides on who qualifies, what a patient evaluation
+                            involves, which documents you need, and how California&apos;s
+                            current rules affect you.
+                        </p>
+                        <div className="mt-8 flex flex-wrap justify-center gap-4">
+                            <Link
+                                href="/our-doctors/"
+                                className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-amber px-6 text-base font-semibold text-white transition-colors hover:bg-[#d4922f]"
+                            >
+                                Meet Our Doctors
+                                <ArrowRight className="size-4" aria-hidden />
+                            </Link>
+                            <Link
+                                href="/policy/editorial-policy/"
+                                className="inline-flex h-12 items-center justify-center rounded-lg border border-dark-green bg-dark-green/10 px-6 text-base font-semibold text-dark-green transition-colors hover:bg-white/10"
+                            >
+                                Editorial Policy
+                            </Link>
+                        </div>
+
                     </div>
                 </section>
 
                 <section className="ds-section bg-dark-green">
                     <div className="ds-container">
-
                         <h2 className="ds-h2 text-balance mx-auto text-center">
-                            <span className="text-white">Take the Next Step </span>
+                            <span className="text-white">Take the Next Step</span>{" "}
                             <span className="text-amber">With Vallejo 420 MD</span>
                         </h2>
                         <p className="ds-lead mx-auto mt-2 text-center max-w-2xl text-pretty text-white/90">
@@ -455,7 +454,7 @@ export default function EditorialTeamPage() {
                                 href={contactInfo.phoneHref}
                                 className="inline-flex h-12 items-center justify-center rounded-lg border border-primary px-6 text-base font-semibold text-dark-green transition-colors bg-white hover:bg-light-green"
                             >
-                                Speak With Our Team 
+                                Speak With Our Team
                             </a>
                         </div>
                         <p className="ds-body mx-auto mt-10 max-w-3xl text-pretty text-center text-sm leading-relaxed text-white/85 md:text-base">

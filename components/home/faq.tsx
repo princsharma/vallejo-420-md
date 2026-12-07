@@ -15,7 +15,7 @@ export function HomeFaq() {
       <div className="ds-container grid gap-10 lg:grid-cols-[0.42fr_0.58fr] lg:gap-14 xl:gap-16">
         <div className="min-w-0 text-center lg:text-left">
           <h2 className="ds-h2 text-balance">
-            <span className="block text-dark-green">Frequently Asked</span>
+            <span className="block text-dark-green">Frequently Asked</span>{" "}
             <span className="block text-amber">Questions</span>
           </h2>
           <p className="ds-body ds-mt-after-heading mx-auto max-w-xl text-pretty text-black/90 lg:mx-0 lg:max-w-none">

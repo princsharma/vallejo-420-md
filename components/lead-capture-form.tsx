@@ -217,11 +217,19 @@ export function LeadCaptureForm({ submitLabel = "Get Your Card" }: LeadCaptureFo
             onCheckedChange={(checked) => handleTermsAcceptedChange(checked === true)}
             aria-invalid={!!errors.termsAccepted}
           />
-          <Label htmlFor="leadTermsAccepted" className="text-sm font-normal text-black/90">
-            I accept the{" "}
-            <a href="/policy/terms-of-use/" className="text-primary underline-offset-2 hover:underline">
-              Terms and Conditions
-            </a>
+          <Label
+            htmlFor="leadTermsAccepted"
+            className="min-w-0 flex-1 items-start gap-0 text-sm font-normal leading-snug text-black/90"
+          >
+            <span>
+              I accept the{" "}
+              <a
+                href="/policy/terms-of-use/"
+                className="text-primary underline-offset-2 hover:underline"
+              >
+                Terms and Conditions
+              </a>
+            </span>
           </Label>
         </div>
         {errors.termsAccepted && (
@@ -237,8 +245,8 @@ export function LeadCaptureForm({ submitLabel = "Get Your Card" }: LeadCaptureFo
         >
           {submitting ? "Processing..." : submitLabel}
         </Button>
-        <p className="ds-small text-center text-black/90">
-          By continuing, you agree to be contacted about your evaluation.
+        <p className="ds-small text-center mt-3  text-black/90">
+        Your information is reviewed securely by a licensed physician and managed in compliance with HIPAA guidelines.
         </p>
       </div>
     </form>

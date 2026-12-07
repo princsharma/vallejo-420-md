@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { HomeBenefits } from "@/components/home/benefits";
 import { HomeConditions } from "@/components/home/conditions";
 import { HomeEvaluation } from "@/components/home/evaluation";
+import { HomeEvaluationPhysicians } from "@/components/home/evaluation-physicians";
 import { HomeFaq } from "@/components/home/faq";
 import { HomeFinalCta } from "@/components/home/final-cta";
 import { HomeHero } from "@/components/home/hero";
@@ -352,6 +353,7 @@ export default function Home() {
         <HomeHero />
         <HomeProcess />
         <HomeEvaluation />
+        <HomeEvaluationPhysicians />
         <HomeBenefits />
         <HomeConditions />
         <HomePricing />

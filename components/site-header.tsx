@@ -121,7 +121,7 @@ export function SiteHeader() {
             type="button"
             size="lg"
             onClick={openEvaluationForm}
-            className="hidden h-10 shrink-0 rounded-lg px-3 text-sm font-semibold shadow-none md:inline-flex lg:h-11 lg:px-5 lg:text-base"
+            className="hidden h-10 shrink-0 rounded-lg px-3 text-sm capitalize font-semibold shadow-none md:inline-flex lg:h-11 lg:px-5 lg:text-base"
           >
             Book evaluation
           </Button>

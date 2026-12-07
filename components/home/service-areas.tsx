@@ -6,7 +6,7 @@ export function HomeServiceAreas() {
       <div className="ds-container">
         <div className="mx-auto w-full max-w-4xl text-center">
           <h2 className="ds-h2 text-balance mx-auto text-center">
-            <span className="block text-white">{homeAreas.titleLine1}</span>
+            <span className="block text-white">{homeAreas.titleLine1}</span>{" "}
             <span className="block text-amber">{homeAreas.titleAmber}</span>
           </h2>
           <p className="ds-lead ds-mt-after-heading text-pretty text-white/85">

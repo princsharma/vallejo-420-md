@@ -122,8 +122,8 @@ export default async function DoctorProfilePage({ params }: PageProps) {
                     <>
                       <span className="text-dark-green">
                         {doctor.name.replace(", MD", ",")}
-                      </span>
-                      <span className="text-amber"> MD</span>
+                      </span>{" "}
+                      <span className="text-amber">MD</span>
                     </>
                   ) : (
                     <span className="text-dark-green">{doctor.name}</span>
@@ -161,7 +161,7 @@ export default async function DoctorProfilePage({ params }: PageProps) {
         <section className="ds-section bg-white">
           <div className="ds-container max-w-3xl">
             <h2 className="ds-h2 text-balance">
-              <span className="text-dark-green">About </span>
+              <span className="text-dark-green">About</span>{" "}
               <span className="text-amber">{doctor.name}</span>
             </h2>
             <div className="ds-body mt-6 space-y-4 text-pretty text-black/90">

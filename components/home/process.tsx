@@ -10,7 +10,7 @@ export function HomeProcess() {
       <div className="ds-container grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
         <div className="min-w-0 text-center lg:text-left">
           <h2 className="ds-h2 text-balance">
-            <span className="text-dark-green">How to Get a </span>
+            <span className="text-dark-green">How to Get a</span>{" "}
             <span className="text-amber">Medical Marijuana Card in Vallejo</span>
           </h2>
           <p className="ds-lead ds-mt-after-heading mx-auto max-w-xl text-pretty text-black/90 lg:mx-0 lg:max-w-none">

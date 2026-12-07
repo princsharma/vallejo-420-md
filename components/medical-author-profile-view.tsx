@@ -59,7 +59,7 @@ export function MedicalAuthorProfileView({
       <section className="ds-section bg-section-green">
         <div className="ds-container max-w-3xl text-center">
           <h2 className="ds-h2 text-balance">
-            <span className="text-dark-green">Author at a </span>
+            <span className="text-dark-green">Author at a</span>{" "}
             <span className="text-amber">Glance</span>
           </h2>
           <p className="ds-lead mt-4 text-pretty text-black/90">
@@ -87,7 +87,7 @@ export function MedicalAuthorProfileView({
       <section className="ds-section bg-white">
         <div className="ds-container mx-auto max-w-3xl">
           <h2 className="ds-h2 text-balance text-center">
-            <span className="text-dark-green">About </span>
+            <span className="text-dark-green">About</span>{" "}
             <span className="text-amber">{profile.shortName}</span>
           </h2>
           <div className="ds-lead mt-6 space-y-4 text-pretty text-black/90 text-center mx-auto">
@@ -101,7 +101,7 @@ export function MedicalAuthorProfileView({
       <section className="ds-section bg-warm-white" id="areas-of-expertise">
         <div className="ds-container">
           <h2 className="ds-h2 mx-auto max-w-3xl text-center text-balance">
-            <span className="text-dark-green">Professional </span>
+            <span className="text-dark-green">Professional</span>{" "}
             <span className="text-amber">Background</span>
           </h2>
           <div className="mt-10 grid gap-5 lg:grid-cols-3 lg:items-stretch">
@@ -152,7 +152,7 @@ export function MedicalAuthorProfileView({
         <div className="ds-container">
           <div className="mx-auto w-full max-w-4xl text-center">
             <h2 className="ds-h2 text-balance">
-              <span className="text-white">Coverage at </span>
+              <span className="text-white">Coverage at</span>{" "}
               <span className="text-amber">Vallejo 420 MD</span>
             </h2>
             <p className="ds-lead ds-mt-after-heading text-pretty text-white/85">
@@ -182,7 +182,7 @@ export function MedicalAuthorProfileView({
         <div className="ds-container">
           <div className="mx-auto max-w-4xl text-center">
             <h2 className="ds-h2 text-balance">
-              <span className="text-dark-green">Contact & </span>
+              <span className="text-dark-green">Contact &</span>{" "}
               <span className="text-amber">Verified Profiles</span>
             </h2>
             <p className="ds-lead ds-mt-after-heading text-pretty text-black/90">

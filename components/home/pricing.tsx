@@ -9,7 +9,7 @@ export function HomePricing() {
     <section id="pricing" className="ds-section bg-warm-white">
       <div className="ds-container">
         <h2 className="ds-h2 mx-auto text-center text-balance md:whitespace-nowrap">
-          <span className="text-dark-green">Medical Marijuana </span>
+          <span className="text-dark-green">Medical Marijuana</span>{" "}
           <span className="text-amber">Card Cost in Vallejo</span>
         </h2>
 

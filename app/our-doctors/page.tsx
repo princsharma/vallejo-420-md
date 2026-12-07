@@ -193,7 +193,7 @@ export default function OurDoctorsPage() {
         <section className="ds-section bg-white" id="our-doctors">
           <div className="ds-container">
             <h2 className="ds-h2 text-balance text-center">
-              <span className="text-dark-green">Our </span>
+              <span className="text-dark-green">Our</span>{" "}
               <span className="text-amber">Doctors</span>
             </h2>
             <p className="ds-lead mx-auto mt-4 max-w-2xl text-pretty text-center text-black/90">
@@ -247,7 +247,7 @@ export default function OurDoctorsPage() {
         <section className="ds-section bg-section-green text-center">
           <div className="ds-container">
             <h2 className="ds-h2 mx-auto max-w-3xl text-balance text-center">
-              <span className="block text-dark-green">Why Vallejo Patients Choose</span>
+              <span className="block text-dark-green">Why Vallejo Patients Choose</span>{" "}
               <span className="block text-amber">Our Doctors</span>
             </h2>
             <p className="ds-lead ds-mt-after-heading mx-auto max-w-2xl text-pretty text-center text-black/90">
@@ -330,7 +330,7 @@ export default function OurDoctorsPage() {
           <div className="ds-container grid gap-6 lg:grid-cols-2 lg:items-start lg:gap-8">
             <div className="min-w-0 rounded-2xl border border-border bg-white p-6 md:p-8">
               <h2 className="ds-h2 text-balance">
-                <span className="text-dark-green">How Our Doctors </span>
+                <span className="text-dark-green">How Our Doctors</span>{" "}
                 <span className="text-amber">Evaluate Patients</span>
               </h2>
               <p className="ds-lead ds-mt-after-heading text-pretty text-black/90">
@@ -454,7 +454,7 @@ export default function OurDoctorsPage() {
         <section className="ds-section bg-white">
           <div className="ds-container">
             <h2 className="ds-h2 mx-auto max-w-3xl text-center text-balance capitialize">
-              <span className="text-dark-green">Frequently Asked </span>
+              <span className="text-dark-green">Frequently Asked</span>{" "}
               <span className="text-amber">Questions</span>
             </h2>
 

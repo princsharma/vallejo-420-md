@@ -2,9 +2,14 @@
 "use client";
 
 import { useState } from "react";
-import { Quote } from "lucide-react";
+import { Quote, ExternalLink } from "lucide-react";
 
 import { homeReviews } from "@/lib/home-content";
+import { Button } from "@/components/ui/button";
+
+const YELP_REVIEWS_URL =
+  "https://www.yelp.com/biz/vallejo-420-evaluations-vallejo/";
+
 
 export function HomeReviews() {
   const [expandedReviews, setExpandedReviews] = useState<string[]>([]);
@@ -24,7 +29,7 @@ export function HomeReviews() {
           <h2 className="ds-h2 text-balance">
             <span className="block text-dark-green">
               What Vallejo Patients Say About
-            </span>
+            </span>{" "}
             <span className="block text-amber">Vallejo 420 MD</span>
           </h2>
         </div>
@@ -84,6 +89,23 @@ export function HomeReviews() {
               </div>
             ))}
           </div>
+        </div>
+
+        <div className="mt-10 flex justify-center">
+          <Button
+            className="h-12 w-full max-w-xs gap-2 rounded-lg font-semibold sm:w-[70%]"
+            render={
+              <a
+                href={YELP_REVIEWS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+              />
+            }
+            nativeButton={false}
+          >
+            Read More Reviews
+            <ExternalLink className="size-4" strokeWidth={2} aria-hidden />
+          </Button>
         </div>
       </div>
     </section>

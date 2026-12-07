@@ -38,8 +38,8 @@ export function DoctorRickRieserProfileView({
             <DoctorPhotoPlaceholder label={doctor.name} photoSrc={doctor.photoSrc} />
             <div>
               <h1 className="ds-h1 text-balance text-primary">
-                <span className="text-dark-green">Dr. Rick Rieser,</span>
-                <span className="text-amber"> MD</span>
+                <span className="text-dark-green">Dr. Rick Rieser,</span>{" "}
+                <span className="text-amber">MD</span>
               </h1>
               <p className="ds-lead mt-3 text-pretty text-dark-green">
                 {profile.tagline}
@@ -66,7 +66,7 @@ export function DoctorRickRieserProfileView({
         <div className="ds-container">
           <div className="mx-auto max-w-3xl">
             <h2 className="ds-h2 text-balance text-center">
-              <span className="text-dark-green">Medical </span>
+              <span className="text-dark-green">Medical</span>{" "}
               <span className="text-amber">Credentials</span>
             </h2>
             <p className="ds-lead mt-4 text-pretty text-black/90 text-center">
@@ -114,7 +114,7 @@ export function DoctorRickRieserProfileView({
       <section className="ds-section bg-dark-green">
         <div className="ds-container">
           <h2 className="ds-h2 text-balance text-center">
-            <span className="text-white">Education & Professional </span>
+            <span className="text-white">Education & Professional</span>{" "}
             <span className="text-amber">Qualifications</span>
           </h2>
           <p className="ds-lead ds-mt-after-heading max-w-2xl text-pretty text-white text-center mx-auto">
@@ -141,7 +141,7 @@ export function DoctorRickRieserProfileView({
       <section className="ds-section bg-white">
         <div className="ds-container max-w-3xl">
           <h2 className="ds-h2 text-balance text-center">
-            <span className="text-dark-green">About </span>
+            <span className="text-dark-green">About</span>{" "}
             <span className="text-amber">Dr. Rick Rieser</span>
           </h2>
           <div className="ds-lead mt-5 text-pretty text-center text-black/90">
@@ -156,7 +156,7 @@ export function DoctorRickRieserProfileView({
       <section className="ds-section bg-section-green">
         <div className="ds-container max-w-3xl">
           <h2 className="ds-h2 text-balance mx-auto text-center">
-            <span className="text-dark-green">Medical Cannabis Evaluations at </span>
+            <span className="text-dark-green">Medical Cannabis Evaluations at</span>{" "}
             <span className="text-amber">Vallejo 420 MD</span>
           </h2>
           <div className="ds-lead mt-6 space-y-4 text-pretty text-black/90 text-center mx-auto">
@@ -171,7 +171,7 @@ export function DoctorRickRieserProfileView({
       <section className="ds-section bg-white">
         <div className="ds-container">
           <h2 className="ds-h2 mx-auto max-w-3xl text-center text-balance">
-            <span className="text-dark-green">Conditions Reviewed </span>
+            <span className="text-dark-green">Conditions Reviewed</span>{" "}
             <span className="text-amber">During Medical Cannabis Evaluations</span>
           </h2>
           <p className="ds-lead ds-mt-after-heading mx-auto max-w-3xl text-center text-pretty text-black/90">
@@ -214,7 +214,7 @@ export function DoctorRickRieserProfileView({
       <section className="ds-section bg-section-green">
         <div className="ds-container">
           <h2 className="ds-h2 max-w-4xl mx-auto text-balance text-center">
-            <span className="text-dark-green">A Patient-Centered Approach to </span>
+            <span className="text-dark-green">A Patient-Centered Approach to</span>{" "}
             <span className="text-amber">Medical Evaluations</span>
           </h2>
           <p className="ds-lead ds-mt-after-heading max-w-3xl mx-auto text-center text-pretty text-black/90">
@@ -242,7 +242,7 @@ export function DoctorRickRieserProfileView({
       <section className="ds-section bg-dark-green">
         <div className="ds-container max-w-3xl">
           <h2 className="ds-h2 text-balance mx-auto text-center ">
-            <span className="text-white">How to Schedule an </span>
+            <span className="text-white">How to Schedule an</span>{" "}
             <span className="text-amber">Online Evaluation</span>
           </h2>
           <p className="ds-lead mt-4 mx-auto text-center text-white max-w-3xl">
@@ -280,7 +280,7 @@ export function DoctorRickRieserProfileView({
       <section className="ds-section bg-white">
         <div className="ds-container max-w-3xl">
           <h2 className="ds-h2 text-balance mx-auto text-center">
-            <span className="text-dark-green">Frequently Asked </span>
+            <span className="text-dark-green">Frequently Asked</span>{" "}
             <span className="text-amber">Questions</span>
           </h2>
           <Accordion
@@ -344,7 +344,7 @@ export function DoctorRickRieserProfileView({
               {profile.closingTitle.endsWith(" Today") ? (
                 <>
                   {profile.closingTitle.slice(0, -6)}
-                  <span className="text-amber"> Today</span>
+                  <span className="text-amber">{" "}Today</span>
                 </>
               ) : (
                 profile.closingTitle

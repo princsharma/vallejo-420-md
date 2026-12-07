@@ -24,7 +24,7 @@ export function HomeBenefits() {
       <div className="ds-container">
         <div className="grid gap-6 lg:grid-cols-2 lg:gap-12 xl:gap-16">
           <h2 className="ds-h2 min-w-0 text-balance text-center lg:text-left">
-            <span className="text-dark-green">Benefits of a </span>
+            <span className="text-dark-green">Benefits of a</span>{" "}
             <span className="text-amber">Medical Marijuana Card in Vallejo</span>
           </h2>
           <div className="min-w-0 text-center lg:justify-self-end lg:text-left">
@@ -85,21 +85,15 @@ export function HomeBenefits() {
             <h3 className="ds-h4 ds-mt-after-heading">{dispensaryItem.title}</h3>
             <p className="ds-body mt-3 text-pretty text-black/90">{dispensaryItem.body}</p>
             <span
-              className={`mt-4 md:mt-4 md:max-lg:mr-auto md:max-lg:self-start md:max-lg:items-start md:max-lg:gap-2.5 md:max-lg:whitespace-normal max-md:whitespace-nowrap lg:whitespace-nowrap ${benefitPillBadgeClassName}`}
+              className={`mt-4 max-md:whitespace-nowrap lg:whitespace-nowrap ${benefitPillBadgeClassName}`}
             >
               <CircleCheck
-                className={`${benefitPillIconClassName} md:max-lg:mt-0.5`}
+                className={benefitPillIconClassName}
                 strokeWidth={2}
                 aria-hidden
               />
-              <span className="leading-snug">
-                <span className="max-md:inline lg:inline md:max-lg:hidden">
-                  Bring recommendation + ID
-                </span>
-                <span className="hidden text-left md:max-lg:block">
-                  <span className="block">Bring recommendation</span>
-                  <span className="block">+ ID</span>
-                </span>
+              <span className="leading-snug md:max-lg:max-w-[10.5rem] md:max-lg:text-pretty">
+                Bring recommendation + ID
               </span>
             </span>
           </article>
@@ -124,8 +118,8 @@ export function HomeBenefits() {
           <article className="flex h-full min-h-0 flex-col overflow-hidden rounded-2xl border border-border bg-white transition-[border-color,box-shadow,transform] duration-200 hover:-translate-y-0.5 hover:border-primary/25 hover:shadow-[0_8px_24px_rgb(11_93_42_/_8%)] motion-reduce:transition-none motion-reduce:hover:translate-y-0 md:col-span-2">
             <div className="relative h-[200px] w-full shrink-0 md:min-h-[220px] md:flex-1 md:shrink lg:h-[260px] lg:min-h-0 lg:flex-none">
               <Image
-                src="/media/medical marijuana leaf.webp"
-                alt="Vallejo 420 MD team member ready to help with your doctor-led medical assessment"
+                src="/media/medical-marijuana-leaf.webp"
+                alt="cannabis plant with leaves and bud"
                 fill
                 sizes="(min-width: 768px) 66vw, 100vw"
                 className="object-cover object-center"
@@ -147,7 +141,7 @@ export function HomeBenefits() {
               </div>
             </div>
           </article>
-          
+
         </div>
       </div>
     </section>

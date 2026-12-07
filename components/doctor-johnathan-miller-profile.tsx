@@ -121,7 +121,7 @@ export function DoctorJohnathanMillerProfileView({
       <section className="ds-section bg-white">
         <div className="ds-container max-w-3xl text-center mx-auto">
           <h2 className="ds-h2 text-balance">
-            <span className="text-dark-green">About </span>
+            <span className="text-dark-green">About</span>{" "}
             <span className="text-amber">Dr. Johnathan Miller</span>
           </h2>
           <div className="ds-lead mt-6 space-y-4 text-pretty text-black/90">
@@ -136,7 +136,7 @@ export function DoctorJohnathanMillerProfileView({
       <section className="ds-section bg-section-green">
         <div className="ds-container max-w-xl">
           <h2 className="ds-h2 text-balance mx-auto text-center">
-            <span className="text-dark-green">Medical Cannabis Evaluations </span>
+            <span className="text-dark-green">Medical Cannabis Evaluations</span>{" "}
             <span className="text-amber">Through Vallejo 420 MD</span>
           </h2>
           <p className="ds-lead mt-6 text-pretty text-black/90 text-center">
@@ -158,7 +158,7 @@ export function DoctorJohnathanMillerProfileView({
       <section className="ds-section bg-white">
         <div className="ds-container">
           <h2 className="ds-h2 mx-auto max-w-3xl text-center text-balance">
-            <span className="text-dark-green">Conditions Reviewed </span>
+            <span className="text-dark-green">Conditions Reviewed</span>{" "}
             <span className="text-amber">During Medical Cannabis Evaluations</span>
           </h2>
           <p className="ds-lead ds-mt-after-heading mx-auto max-w-3xl text-center text-pretty text-black/90">
@@ -195,7 +195,7 @@ export function DoctorJohnathanMillerProfileView({
       <section className="ds-section bg-section-green">
         <div className="ds-container max-w-3xl">
           <h2 className="ds-h2 text-balance mx-auto text-center">
-            <span className="text-dark-green">What to Expect During an </span>
+            <span className="text-dark-green">What to Expect During an</span>{" "}
             <span className="text-amber">Online Medical Cannabis Evaluation</span>
           </h2>
           <p className="ds-body mt-4 text-black/90 mx-auto text-center">
@@ -233,7 +233,7 @@ export function DoctorJohnathanMillerProfileView({
       <section className="ds-section bg-dark-green">
         <div className="ds-container">
           <h2 className="ds-h2 text-balance mx-auto text-center">
-            <span className="text-white">Why Choose </span>
+            <span className="text-white">Why Choose</span>{""}
             <span className="text-amber">Vallejo 420 MD?</span>
           </h2>
           <p className="ds-lead ds-mt-after-heading max-w-2xl text-pretty mx-auto text-center text-white">
@@ -277,7 +277,7 @@ export function DoctorJohnathanMillerProfileView({
       <section className="ds-section bg-white">
         <div className="ds-container max-w-3xl mx-auto text-center">
           <h2 className="ds-h2 text-balance">
-            <span className="text-dark-green">Frequently Asked </span>
+            <span className="text-dark-green">Frequently Asked</span>{" "}
             <span className="text-amber">Questions</span>
           </h2>
           <Accordion
@@ -311,7 +311,7 @@ export function DoctorJohnathanMillerProfileView({
               aria-hidden
             />
             <h2 className="relative ds-h2 text-balance text-white mx-auto text-center ">
-             <span className="text-white">Connect With a Physician Through </span>
+             <span className="text-white">Connect With a Physician Through</span>{" "}
              <span className="text-amber">Vallejo 420 MD</span>
               {/* {profile.closingTitle} */}
             </h2>

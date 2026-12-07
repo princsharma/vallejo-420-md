@@ -246,7 +246,7 @@ export default function AboutUsPage() {
             <div className="grid gap-8 md:grid-cols-2 md:items-stretch md:gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
               <div className="min-w-0 text-center md:text-left">
                 <h2 className="ds-h2 text-balance">
-                  <span className="text-dark-green">Why We started </span>
+                  <span className="text-dark-green">Why We started</span>{" "}
                   <span className="text-amber">Vallejo 420 MD</span>
                 </h2>
                 <div className="ds-lead mx-auto mt-4 max-w-xl space-y-4 text-pretty text-black/90 md:mx-0 md:max-w-none">
@@ -282,7 +282,7 @@ export default function AboutUsPage() {
         <section className="ds-section bg-section-green">
           <div className="ds-container">
             <h2 className="ds-h2 text-balance text-center">
-              <span className="text-dark-green">What Sets Us </span>
+              <span className="text-dark-green">What Sets Us</span>{" "}
               <span className="text-amber">Apart</span>
             </h2>
            <ul className="mt-8 grid list-none gap-5 md:grid-cols-2 lg:grid-cols-6">
@@ -310,7 +310,7 @@ export default function AboutUsPage() {
           <div className="ds-container grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
             <div className="min-w-0 text-center md:text-left">
               <h2 className="ds-h2 text-balance">
-                <span className="text-dark-green">How It </span>
+                <span className="text-dark-green">How It</span>{" "}
                 <span className="text-amber">Works</span>
               </h2>
               <p className="ds-lead ds-mt-after-heading mx-auto max-w-xl text-pretty text-left md:text-left text-black/90 lg:mx-0 lg:max-w-none">
@@ -384,7 +384,7 @@ export default function AboutUsPage() {
             <div className="mx-auto max-w-3xl text-center">
               <p className="ds-eyebrow">Meet the physicians</p>
               <h2 className="ds-h2 mt-2 text-balance">
-                <span className="text-dark-green">Meet Our </span>
+                <span className="text-dark-green">Meet Our</span>{" "}
                 <span className="text-amber">Doctors</span>
               </h2>
               <p className="ds-lead ds-mt-after-heading text-pretty text-black/90">
@@ -442,7 +442,7 @@ export default function AboutUsPage() {
         <section className="ds-section bg-warm-white">
           <div className="ds-container">
             <h2 className="ds-h2 text-balance text-center md:text-center">
-              <span className="text-dark-green">What Happens During  </span>
+              <span className="text-dark-green">What Happens During</span>{" "}
               <span className="text-amber"> Your  Evaluation</span>
             </h2>
             <ol className="mt-8 grid list-none gap-5 md:grid-cols-2">
@@ -467,7 +467,7 @@ export default function AboutUsPage() {
         <section className="ds-section bg-section-green">
           <div className="ds-container">
             <h2 className="ds-h2 text-balance text-center md:text-center">
-              <span className="text-dark-green">What We Do and </span>
+              <span className="text-dark-green">What We Do and</span>{" "}
               <span className="text-amber"> What We Don&apos;t</span>
             </h2>
             <div className="mt-8 grid gap-5 md:gap-6 lg:grid-cols-2 lg:items-stretch">
@@ -521,7 +521,7 @@ export default function AboutUsPage() {
         <section className="ds-section bg-warm-white">
           <div className="ds-container">
             <h2 className="ds-h2 text-balance text-center md:text-center">
-              <span className="text-dark-green">Our Commitment </span>
+              <span className="text-dark-green">Our Commitment</span>{" "}
               <span className="text-amber">to  You</span>
             </h2>
             <ul className="mt-8 grid list-none gap-5 sm:grid-cols-2 lg:grid-cols-4">

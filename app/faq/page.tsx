@@ -65,7 +65,7 @@ export default function FaqPage() {
           <h1 className="ds-h1 mx-auto mt-10 max-w-6xl text-center text-primary md:mt-13">
             <span className="block whitespace-normal text-white">
               Frequently Asked
-            </span>
+            </span>{" "}
             <span className="block whitespace-normal text-amber">
               Questions
             </span>

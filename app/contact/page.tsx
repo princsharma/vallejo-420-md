@@ -112,7 +112,7 @@ export default function ContactPage() {
             <div className="mx-auto max-w-3xl text-center">
               <p className="ds-eyebrow">Reach us</p>
               <h2 className="ds-h2 mt-2 text-balance capitalize">
-                <span className="text-dark-green">We’d love to </span>
+                <span className="text-dark-green">We'd love to</span>{" "}
                 <span className="text-amber">Hear from you</span>
               </h2>
               <p className="ds-lead mx-auto mt-4 max-w-xl text-pretty text-black/90">
@@ -184,7 +184,7 @@ export default function ContactPage() {
             <div>
               <p className="ds-eyebrow text-amber">Our location</p>
               <h2 className="ds-h2 mt-2 text-balance">
-                <span className="text-dark-green">Visit us </span>
+                <span className="text-dark-green">Visit us</span>{" "}
                 <span className="text-amber">in Vallejo</span>
               </h2>
               <a
@@ -239,7 +239,7 @@ export default function ContactPage() {
                 Calls during business hours are usually answered right away, or
                 returned within a few hours. Emails and messages get a reply
                 within one business day, often sooner. If your question needs a
-                specialist, we’ll pass it to the right person on our team.
+                specialist, we'll pass it to the right person on our team.
               </p>
             </div>
           </div>
