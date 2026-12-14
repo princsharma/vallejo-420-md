@@ -2,7 +2,6 @@ export type SeoPageIntroKey =
   | "home"
   | "contact"
   | "policy"
-  | "sitemap"
   | "get-your-card"
   | "about-us"
   | "editorial-team"
@@ -43,16 +42,6 @@ export const seoPageIntros: Record<
       "Telehealth consent explains how video visits work, your rights as a patient, and when a physician may decline to issue a recommendation. Privacy and HIPAA documents describe how health information is stored, shared with evaluating clinicians, and protected on our systems.",
       "Refund and shipping policies set expectations for digital delivery timelines, optional physical card fulfillment, and charge disputes. Editorial and disclaimer policies explain how educational content is produced and that site copy is not individualized medical advice.",
       "If you need accommodations to use this website or complete booking, the accessibility statement outlines how to request help. We aim to respond to accessibility feedback promptly.",
-    ],
-  },
-  sitemap: {
-    title: "Using this sitemap",
-    paragraphs: [
-      "This page lists the main public URLs on vallejo420md.com so visitors and search engines can find core content quickly. It mirrors the XML sitemap crawlers use at /sitemap.xml.",
-      "You will find paths for medical marijuana evaluations, physician profiles, patient FAQs, editorial standards, and legal policies. URLs may be added or removed as the site grows.",
-      "Core marketing pages describe our Vallejo telehealth service, pricing, and service areas. Physician and editorial directories link to individual profiles with credentials and roles on the site.",
-      "Policy documents live under /policy/ with separate pages for privacy, telehealth consent, refunds, and related compliance topics. FAQs collect answers to scheduling and eligibility questions in one searchable list.",
-      "Search engines should prefer the canonical HTTPS URLs shown here. If you manage SEO tools, compare this table to your crawl coverage to confirm important paths are indexed.",
     ],
   },
   "get-your-card": {

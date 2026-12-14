@@ -4,31 +4,22 @@ import { useEffect } from "react";
 
 interface DeferredAnalyticsProps {
   gtmId: string;
-  gaId?: string;
   timeout?: number;
 }
 
 declare global {
   interface Window {
     dataLayer: unknown[];
-    gtag?: (...args: unknown[]) => void;
   }
 }
 
 export function DeferredAnalytics({
   gtmId,
-  gaId,
   timeout = 6000,
 }: DeferredAnalyticsProps) {
   useEffect(() => {
-    // Initialize dataLayer and gtag queue immediately so events can be queued safely
+    // Initialize dataLayer immediately so GTM events can be queued safely
     window.dataLayer = window.dataLayer || [];
-    if (!window.gtag) {
-      window.gtag = function () {
-        // eslint-disable-next-line prefer-rest-params
-        window.dataLayer.push(arguments);
-      };
-    }
 
     // Do not load external trackers during automated performance evaluations
     const isBot =
@@ -52,18 +43,6 @@ export function DeferredAnalytics({
         document.head.appendChild(gtmScript);
       }
 
-      // Load Google Analytics 4 (if configured)
-      if (gaId) {
-        const gaScript = document.createElement("script");
-        gaScript.async = true;
-        gaScript.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(gaId)}`;
-        document.head.appendChild(gaScript);
-
-        window.gtag?.("js", new Date());
-        window.gtag?.("config", gaId, {
-          send_page_view: true,
-        });
-      }
     };
 
     const userEvents: (keyof WindowEventMap)[] = [
@@ -116,7 +95,7 @@ export function DeferredAnalytics({
     return () => {
       cleanupListeners();
     };
-  }, [gtmId, gaId, timeout]);
+  }, [gtmId, timeout]);
 
   return null;
 }
