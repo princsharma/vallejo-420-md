@@ -1,16 +1,9 @@
-import { NextResponse } from "next/server";
-
 import {
   buildSitemapEntries,
   entriesToXml,
-  prefersHtmlSitemapView,
 } from "@/lib/sitemap-data";
 
-export async function GET(request: Request) {
-  if (prefersHtmlSitemapView(request)) {
-    return NextResponse.redirect(new URL("/sitemap/", request.url), 302);
-  }
-
+export async function GET() {
   const entries = buildSitemapEntries();
   const xml = entriesToXml(entries);
 
