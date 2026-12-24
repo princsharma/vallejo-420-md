@@ -1,7 +1,5 @@
 import Link from "next/link";
 
-import { SeoPageIntro } from "@/components/seo-page-intro";
-
 import {
   buildSitemapEntries,
   SITEMAP_SECTIONS,
@@ -113,7 +111,6 @@ export function SitemapHtmlView({ lastmod }: { lastmod?: string }) {
             </tbody>
           </table>
         </div>
-        <SeoPageIntro page="sitemap" className="rounded-b-xl" />
       </main>
     </div>
   );
